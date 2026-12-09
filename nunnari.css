@@ -12,9 +12,8 @@
     padding-right: 15px;
 }
 
-div p {
+div p, .paper {
 	margin-bottom: 1em;
-	/* text-align: justify; */
 }
 
 div h2 {
