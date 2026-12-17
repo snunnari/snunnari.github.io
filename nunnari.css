@@ -8,44 +8,81 @@
   src: url("fonts/eb-garamond-latin.woff2") format("woff2");
 }
 
+/* Base styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #212529;
+  background-color: #fff;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+p, ul {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+/* Lists of papers and resources */
+ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+.abstract {
+  font-size: 0.9em;
+}
+
+/* Page width and side margins */
 .main-container {
-  margin-top: 56px;
+  margin: 56px auto 0;
   max-width: 1600px;    /* try 1500–1700 */
-  padding-left: 40px;
-  padding-right: 40px;
-  margin-left: auto;    /* centers the max-width block */
-  margin-right: auto;
+  padding-left: 55px;
+  padding-right: 55px;
+  padding-bottom: 24px;
 }
 
-.text-content {
-	padding-left: 15px;
-    padding-right: 15px;
+/* Name (h1) and section headers (h2) */
+h1, h2 {
+  font-family: "EB Garamond", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.2;
 }
 
-div p, .paper {
-	margin-bottom: 1em;
+h1 {
+  font-size: 3rem;
+  margin: 0 0 0.4em;
 }
 
-div h2, .section-title {
-	font-family: "EB Garamond", Georgia, serif;
-	font-weight: 400;
+h2 {
+  font-size: 1.9rem;
+  margin: 2rem 0 1rem;
 }
 
-div h2 {
-	font-size: 3rem;
-	margin-bottom: 0.4em;
-}
-
-.section-title {
-	font-size: 1.9rem;
-	margin-top: 2rem;
-	margin-bottom: 1rem;
-}
-
-.abstract{
-	font-size:0.9em;
-}
-
+/* Phones */
 @media screen and (max-width: 600px) {
   .main-container {
     margin-top: 32px;
@@ -53,12 +90,7 @@ div h2 {
     padding-right: 20px;
   }
 
-  .text-content {
-    padding-left: 0;
-    padding-right: 0;
-  }
-
-  div h2 {
+  h1 {
     font-size: 2.5rem;
   }
 }
